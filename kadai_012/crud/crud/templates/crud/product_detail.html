@@ -1,0 +1,9 @@
+<h1>{{ product.name }}</h1>
+<p>価格: {{ product.price }}</p>
+<p>カテゴリ: {{ product.get_category_display }}</p>
+
+{% if product.image %}
+    <img src="{{ product.image.url }}" alt="{{ product.name }}" width="300">
+{% endif %}
+
+<p>商品詳細の説明: {{ product.description }}</p>
